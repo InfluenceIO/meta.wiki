@@ -45,3 +45,7 @@ Provide development email
 Provide as much as information about the plugin to the end user so he know what he is doing.
 
 
+## Installation guide 
+
+How do the customer is supposed to know what to do after he has installed the app/plugin and now what is next such as he need to signup for our service define this in the guide or just make him follow the link or show him the video.
+
